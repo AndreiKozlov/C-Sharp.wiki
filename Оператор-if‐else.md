@@ -1,0 +1,30 @@
+### Стандартный пример
+```
+int gold = Random.Range(10,100);
+
+Debug.Log(gold);
+
+if (gold > 50) {
+    Debug.Log("Золота больше: 50");
+} 
+else if (gold < 15) {
+    Debug.Log("Золота меньше: 15");
+} 
+else {
+    Debug.Log($"Золота в кармане: {gold}");
+}
+```
+
+### True False
+```
+bool door = false;
+string weapon = "Pistol";
+
+if (!door) {
+    Debug.Log("Дверь закрыта");
+}
+
+if (weapon != "Plank") {
+    Debug.Log("В руках пистолет");
+}
+```
