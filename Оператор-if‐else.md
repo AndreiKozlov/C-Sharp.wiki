@@ -1,4 +1,4 @@
-### Стандартный пример
+## Стандартный пример
 ```c#
 int gold = Random.Range(10,100);
 
@@ -15,7 +15,7 @@ else {
 }
 ```
 
-### True False
+## True False
 ```c#
 bool door = false;
 string weapon = "Pistol";
@@ -29,7 +29,7 @@ if (weapon != "Plank") {
 }
 ```
 
-### Вложенные условия
+## Вложенные условия
 ```c#
 bool WeaponEquipped = true;
 string WeaponType = "Pistol";
@@ -47,7 +47,7 @@ else
 }
 ```
 
-# Сложные условия
+## Сложные условия
 ```c#
 bool WeaponEquipped = true;
 string WeaponType = "Pistol";
