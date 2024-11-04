@@ -28,3 +28,21 @@ if (weapon != "Plank") {
     Debug.Log("В руках пистолет");
 }
 ```
+
+### Вложенные условия
+```c#
+bool WeaponEquipped = true;
+string WeaponType = "Pistol";
+
+if (WeaponEquipped) 
+{
+    if (WeaponType == "Pistol") 
+    {
+        Debug.Log("Враг вооружен пистолетом");
+    }
+}
+else 
+{
+    Debug.Log("Враг без оружия");
+}
+```
