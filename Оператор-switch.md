@@ -35,24 +35,26 @@ using UnityEngine;
 
 public class Test : MonoBehaviour {
 
-    private string _characterAction = "Attack";
+    private int _diceRoll = 7;
 
     void Start()
     {
-        switch (_characterAction) 
+        switch (_diceRoll) 
         {
-            case "Heal":
-                Debug.Log("Персонаж лечится");
+            case 7:
+            case 15:
+                Debug.Log("Сюда провалились");
                 break;
 
-            case "Attack":
-                Debug.Log("Персонаж атакует");
+            case 20:
+                Debug.Log("Бросок на 20ку");
                 break;
 
             default:
-                Debug.Log("Персонаж стоит");
+                Debug.Log("Значение по умолчанию");
                 break;
         }
     }
 }
 ```
+Если значение переменной _diceRoll равно 7, то оператор switch попадет в первый case, который «провалится» и выполнит вариант 15, поскольку в нем отсутствуют блок кода и оператор break. 
