@@ -1,5 +1,5 @@
 ### Пример 1
-``int gold = Random.Range(10,100);`
+int gold = Random.Range(10,100);
 
 `Debug.Log(gold);`
 
