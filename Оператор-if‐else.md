@@ -1,5 +1,5 @@
 ### Стандартный пример
-```
+```c#
 int gold = Random.Range(10,100);
 
 Debug.Log(gold);
@@ -16,7 +16,7 @@ else {
 ```
 
 ### True False
-```
+```c#
 bool door = false;
 string weapon = "Pistol";
 
