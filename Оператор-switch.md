@@ -11,11 +11,11 @@ public class Test : MonoBehaviour {
     {
         switch (_characterAction) 
         {
-            case("Heal"):
+            case "Heal":
                 Debug.Log("Персонаж лечится");
                 break;
 
-            case ("Attack"):
+            case "Attack":
                 Debug.Log("Персонаж атакует");
                 break;
 
