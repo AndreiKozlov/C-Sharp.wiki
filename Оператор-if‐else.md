@@ -48,16 +48,15 @@ else
 ```
 
 ## Сложные условия
+AND (и) **&&** отработает если оба условия истины
+OR (или) **||** отработает если одно из условий истина
 ```c#
 bool WeaponEquipped = true;
 string WeaponType = "Pistol";
 
-if (WeaponEquipped) 
+if (WeaponEquipped && WeaponType == "Pistol") 
 {
-    if (WeaponType == "Pistol") 
-    {
-        Debug.Log("Враг вооружен пистолетом");
-    }
+    Debug.Log("Враг вооружен пистолетом");
 }
 else 
 {
