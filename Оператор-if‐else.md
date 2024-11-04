@@ -46,3 +46,21 @@ else
     Debug.Log("Враг без оружия");
 }
 ```
+
+# Сложные условия
+```c#
+bool WeaponEquipped = true;
+string WeaponType = "Pistol";
+
+if (WeaponEquipped) 
+{
+    if (WeaponType == "Pistol") 
+    {
+        Debug.Log("Враг вооружен пистолетом");
+    }
+}
+else 
+{
+    Debug.Log("Враг без оружия");
+}
+```
