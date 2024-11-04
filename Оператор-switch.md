@@ -1,6 +1,6 @@
 Аналог if-else
 
-``````
+```c#
 using UnityEngine;
 
 public class Test : MonoBehaviour {
@@ -25,4 +25,4 @@ public class Test : MonoBehaviour {
         }
     }
 }
-``````
+```c
