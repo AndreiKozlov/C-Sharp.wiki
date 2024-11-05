@@ -10,9 +10,9 @@ public class Test : MonoBehaviour {
 
     void Start()
     {
-        for (int i = 0; i < Friends.Count; i++)
+        foreach (string friend in Friends) 
         {
-            Debug.Log($"Индекс списка: {i} -> значение: {Friends[i]}");
+            Debug.Log($"{friend} - на месте!");
         }
     }
 }
