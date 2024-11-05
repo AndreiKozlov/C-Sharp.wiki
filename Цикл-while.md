@@ -3,71 +3,23 @@
 
 **Синтаксис цикла while гласит:** _«Пока мое условие истинно, пусть этот блок кода выполняется бесконечно»_
 
-## Список -> перебор
+## Пример
 ```c#
 public class Test : MonoBehaviour {
 
-    List<string> Friends = new List<string>()
-    { "Andrei", "Denis", "Maksim", "Grisha", "Fedor" };
+    private int playerLives = 3;
 
-    void Start()
+void Start()
     {
-        foreach (string friend in Friends) 
+        while (playerLives > 0) 
         {
-            Debug.Log($"{friend} - на месте!");
+            Debug.Log($"Игрок жив, его здоровье: {playerLives} ");
+            playerLives--;
         }
+        Debug.Log($"Игрок умер =(");
     }
 }
 ```
 
-
-## Словарь -> перебор
-```c#
-public class Test : MonoBehaviour {
-
-    // создаем словарь
-    Dictionary<string, int> itemInventory = new Dictionary<string, int>()
-    {
-        { "Potion", 5},
-        { "Antidote", 7},
-        { "Aspirin", 1}
-    };
-
-void Start()
-    {
-        // в цикле перебираем
-        foreach (KeyValuePair<string, int> kvp in itemInventory) {
-            Debug.Log($"Item: {kvp.Key} - {kvp.Value}g");
-        }
-    }
-}
-```
-
-## Словарь -> перебор с if
-```c#
-public class Test : MonoBehaviour {
-
-    private int gold = 100;
-
-    // создаем словарь
-    Dictionary<string, int> itemInventory = new Dictionary<string, int>()
-    {
-        { "Potion", 5},
-        { "Antidote", 7},
-        { "Aspirin", 1}
-    };
-
-void Start()
-    {
-        // в цикле перебираем
-        foreach (KeyValuePair<string, int> kvp in itemInventory) {
-            if (kvp.Value < gold)
-            {
-                Debug.Log($"У вас хватает денег на покупку: {kvp.Key} по цене {kvp.Value}g за штуку");
-            }
-        }
-    }
-}
-```
 
 
