@@ -1,7 +1,7 @@
 Цикл foreach берет каждый элемент в коллекции и сохраняет его в локальной переменной для дальнейшей обработки внутри оператора. Для правильной работы тип локальной переменной должен соответствовать типу элемента коллекции. 
 Цикл foreach можно использовать с массивами и списками, но особенно полезен он при работе со словарями, поскольку для работы ему не нужен числовой индекс.
 
-## Перебор списка
+## Список -> перебор
 ```c#
 public class Test : MonoBehaviour {
 
@@ -19,23 +19,23 @@ public class Test : MonoBehaviour {
 ```
 
 
-## Перебор списка с условием и выходом
+## Словарь -> перебор
 ```c#
 public class Test : MonoBehaviour {
 
-    List<string> Friends = new List<string>()
-    { "Andrei", "Denis", "Maksim", "Grisha", "Fedor" };
-
-    void Start()
+    // создаем словарь
+    Dictionary<string, int> itemInventory = new Dictionary<string, int>()
     {
-        for (int i = 0; i < Friends.Count; i++)
-        {
-            Debug.Log($"Индекс списка: {i} -> значение: {Friends[i]}");
-            if (Friends[i] == "Denis") // условие
-            {
-                Debug.Log("Денис в списке");
-                break; // прекращаем цикл
-            }
+        { "Potion", 5},
+        { "Antidote", 7},
+        { "Aspirin", 1}
+    };
+
+void Start()
+    {
+        // в цикле перебираем
+        foreach (KeyValuePair<string, int> kvp in itemInventory) {
+            Debug.LogFormat("Item: {0} - {1}g", kvp.Key, kvp.Value);
         }
     }
 }
