@@ -35,9 +35,37 @@ void Start()
     {
         // в цикле перебираем
         foreach (KeyValuePair<string, int> kvp in itemInventory) {
-            Debug.LogFormat("Item: {0} - {1}g", kvp.Key, kvp.Value);
+            Debug.Log($"Item: {kvp.Key} - {kvp.Value}g");
         }
     }
 }
 ```
+
+## Словарь -> перебор с if
+```c#
+public class Test : MonoBehaviour {
+
+    private int gold = 100;
+
+    // создаем словарь
+    Dictionary<string, int> itemInventory = new Dictionary<string, int>()
+    {
+        { "Potion", 5},
+        { "Antidote", 7},
+        { "Aspirin", 1}
+    };
+
+void Start()
+    {
+        // в цикле перебираем
+        foreach (KeyValuePair<string, int> kvp in itemInventory) {
+            if (kvp.Value < gold)
+            {
+                Debug.Log($"У вас хватает денег на покупку: {kvp.Key} по цене {kvp.Value}g за штуку");
+            }
+        }
+    }
+}
+```
+
 
